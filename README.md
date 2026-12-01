@@ -1,4 +1,4 @@
-# Quotcat plugin for ChatGPT, Codex and Claude
+# Quotcat plugin for ChatGPT, Codex, Claude and Alice AI
 
 Skills that help the agent work with your Quotcat catalogs and commercial proposals.
 
@@ -23,7 +23,11 @@ If you already added the same server by hand, Claude Code keeps one copy, but Co
 
 Install from this GitHub repository; no GitHub account is needed.
 
-For Alice AI, Alice AI for Business, and Alice AI Pro for Business, follow the [Alice setup guide](docs/connect/en/alice-act.md).
+## Connect Alice AI
+
+For personal Alice AI and Yandex 360, create a personal Quotcat MCP plugin and upload the skills ZIP. For Alice AI Pro for Business in Yandex Cloud, an administrator uploads the organization plugin ZIP, which includes both the MCP connection and the skills.
+
+[Download the Alice packages](yandex/README.md) · [English setup guide](docs/connect/en/alice-act.md) · [Инструкция на русском](docs/connect/ru/alice-act.md)
 
 ## Install in Codex and ChatGPT desktop
 

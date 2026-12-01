@@ -1,0 +1,14 @@
+{
+  "name": "quotcat-plugins",
+  "description": "Plugins of Quotcat for Claude",
+  "owner": {
+    "name": "Quotcat"
+  },
+  "plugins": [
+    {
+      "name": "quotcat",
+      "source": "./",
+      "description": "Quotcat skills for importing and editing catalogs, converting catalog prices, and creating, changing and publishing commercial proposals. Adds the Quotcat connection; sign in to it after install."
+    }
+  ]
+}

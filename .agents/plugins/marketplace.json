@@ -1,0 +1,21 @@
+{
+  "name": "quotcat-plugins",
+  "interface": {
+    "displayName": "Quotcat Plugins"
+  },
+  "plugins": [
+    {
+      "name": "quotcat",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/quotcatapp/plugins.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

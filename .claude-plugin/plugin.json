@@ -1,5 +1,5 @@
 {
   "name": "quotcat",
-  "version": "0.5.80",
+  "version": "0.5.81",
   "description": "Quotcat skills for importing and editing catalogs, converting catalog prices, and creating, changing and publishing commercial proposals. Adds the Quotcat connection; sign in to it after install."
 }

@@ -48,6 +48,8 @@ Then follow the [personal setup steps](#personal-mcp-plugin-and-skills-zip).
 
 ## Personal MCP plugin and skills ZIP
 
+If you already set up a staging plugin by hand, update the server URL below and sign in again if Alice asks.
+
 ### 1. Get a Client ID in Quotcat
 
 1. Open the selected workspace settings → **Агенты и доступ** (**Agents and access**).
@@ -66,7 +68,7 @@ Then follow the [personal setup steps](#personal-mcp-plugin-and-skills-zip).
    | --- | --- |
    | **Название** | `Quotcat` |
    | **Описание** | `Work with Quotcat catalogs and proposals.` |
-   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io/mcp` |
+   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io` |
 
 3. Open **Дополнительно** and fill in the connection settings.
 

@@ -66,7 +66,7 @@
    | --- | --- |
    | **Название** | `Quotcat` |
    | **Описание** | `Work with Quotcat catalogs and proposals.` |
-   | **Адрес MCP-сервера** | `https://staging.quotalogic.io/mcp` |
+   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io/mcp` |
 
 3. Откройте **Дополнительно** и заполните настройки подключения.
 
@@ -76,8 +76,8 @@
    | **Способ авторизации** | **OAuth** |
    | **Авторизация OAuth-клиента** | **Без аутентификации** (без секрета клиента) |
    | **Идентификатор клиента (Client ID)** | Client ID, который вы скопировали в Quotcat |
-   | **URL авторизации** | `https://staging.quotalogic.io/authorize` |
-   | **URL получения токена** | `https://staging.quotalogic.io/token` |
+   | **URL авторизации** | `https://mcp-staging.quotalogic.io/authorize` |
+   | **URL получения токена** | `https://mcp-staging.quotalogic.io/token` |
    | **Области доступа (Scopes)** | Оставьте пустым |
 
 4. Сверьте адрес возврата `https://alice.yandex.ru/plugins/oauth/callback` и нажмите **Создать**.

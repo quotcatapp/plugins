@@ -11,7 +11,7 @@ Skills that help the agent work with your Quotcat catalogs and commercial propos
 
 ## Before you install
 
-The plugin brings both the skills and the Quotcat connection (`.mcp.json`, currently using the staging server). After install, sign in once:
+The plugin brings both the skills and the Quotcat connection (`.mcp.json`). After install, sign in once:
 
 - Claude app, **Code** tab: type only `/mcp`, then click **Connect** next to `quotcat`.
 - Claude Code in a terminal: run `/mcp`, choose `plugin:quotcat:quotcat`, then **Authenticate**.

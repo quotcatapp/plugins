@@ -68,7 +68,7 @@ If you already set up a staging plugin by hand, update the server URL below and 
    | --- | --- |
    | **Название** | `Quotcat` |
    | **Описание** | `Work with Quotcat catalogs and proposals.` |
-   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io` |
+   | **Адрес MCP-сервера** | `https://mcp.quotcat.ru` |
 
 3. Open **Дополнительно** and fill in the connection settings.
 
@@ -78,8 +78,8 @@ If you already set up a staging plugin by hand, update the server URL below and 
    | **Способ авторизации** | **OAuth** |
    | **Авторизация OAuth-клиента** | **Без аутентификации** (no client secret) |
    | **Идентификатор клиента (Client ID)** | The Client ID you copied from Quotcat |
-   | **URL авторизации** | `https://mcp-staging.quotalogic.io/authorize` |
-   | **URL получения токена** | `https://mcp-staging.quotalogic.io/token` |
+   | **URL авторизации** | `https://mcp.quotcat.ru/authorize` |
+   | **URL получения токена** | `https://mcp.quotcat.ru/token` |
    | **Области доступа (Scopes)** | Leave blank |
 
 4. Check that the callback URL is `https://alice.yandex.ru/plugins/oauth/callback`, then click **Создать**.

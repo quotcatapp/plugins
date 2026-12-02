@@ -35,7 +35,7 @@
 
 ### Администратор Yandex Cloud
 
-1. Скачайте [готовый ZIP с плагином для Yandex Cloud](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-cloud-0.5.86.zip). В архиве MCP и все навыки Quotcat.
+1. Скачайте [готовый ZIP с плагином для Yandex Cloud](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-cloud-0.5.87.zip). В архиве MCP и все навыки Quotcat.
 2. С ролью `ai.workProfiles.admin` откройте [Управление в Yandex Cloud](https://aistudio.yandex.ru/manage). В разделе **Плагины организации → Добавить плагин** укажите название **Quotcat**, выберите ZIP и нажмите **Добавить**.
 3. В разделе **Профили** откройте нужный профиль. Добавьте пакет в блоке **Плагины → Плагины организации** и сохраните профиль.
 4. С ролью `admin` в разделе **Рабочие места** выдайте сотруднику место с этим профилем или назначьте профиль уже выданному месту. Для работы сотруднику нужны подписка **Алиса AI Про для бизнеса** и рабочее место. [Рабочие места](https://aistudio.yandex.ru/ru/docs/ai-studio/manage/operations/manage-runtimes)
@@ -47,6 +47,8 @@
 3. Попросите Алису показать каталоги через **Quotcat** и проверьте, что в ответе каталоги выбранного воркспейса.
 
 ## Личный MCP-плагин и ZIP с навыками
+
+Если вы уже настроили тестовый плагин вручную, обновите адрес сервера по инструкции ниже и повторите вход, если Алиса его запросит.
 
 ### 1. Получите Client ID в Quotcat
 
@@ -66,7 +68,7 @@
    | --- | --- |
    | **Название** | `Quotcat` |
    | **Описание** | `Work with Quotcat catalogs and proposals.` |
-   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io/mcp` |
+   | **Адрес MCP-сервера** | `https://mcp-staging.quotalogic.io` |
 
 3. Откройте **Дополнительно** и заполните настройки подключения.
 
@@ -93,7 +95,7 @@
 
 ### 4. Загрузите навыки
 
-1. Скачайте [ZIP со всеми навыками Quotcat](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.86.zip).
+1. Скачайте [ZIP со всеми навыками Quotcat](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.87.zip).
 2. В Алисе откройте **Плагины → Навыки**, нажмите **+** и загрузите ZIP целиком. В списке появится один навык Quotcat со всеми сценариями.
 
 ### 5. Проверьте подключение

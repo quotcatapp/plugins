@@ -20,7 +20,7 @@ Plugins need a paid Claude plan: Pro, Max, Team or Enterprise. The `quotcatapp/p
 1. Open the **Code** tab and start a new session.
 2. Type `/mcp` and send it. Write nothing after `/mcp`.
 3. In the **MCP servers** window click **Connect** next to `quotcat`.
-4. The app asks "Open mcp.quotcat.ru to authorize quotcat?". Click **OK**.
+4. The app asks "Open staging.quotalogic.io to authorize quotcat?". Click **OK**.
 5. In the browser sign in to Quotcat, check the workspace and confirm.
 6. In a new session ask: "Show my catalogs". A list of your catalogs appears.
 

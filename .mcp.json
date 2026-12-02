@@ -2,7 +2,7 @@
   "mcpServers": {
     "quotcat": {
       "type": "http",
-      "url": "https://mcp.quotcat.ru/mcp"
+      "url": "https://staging.quotalogic.io/mcp"
     }
   }
 }

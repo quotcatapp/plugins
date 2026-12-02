@@ -66,7 +66,7 @@ Then follow the [personal setup steps](#personal-mcp-plugin-and-skills-zip).
    | --- | --- |
    | **Название** | `Quotcat` |
    | **Описание** | `Work with Quotcat catalogs and proposals.` |
-   | **Адрес MCP-сервера** | `https://mcp.quotcat.ru/mcp` |
+   | **Адрес MCP-сервера** | `https://staging.quotalogic.io/mcp` |
 
 3. Open **Дополнительно** and fill in the connection settings.
 
@@ -76,8 +76,8 @@ Then follow the [personal setup steps](#personal-mcp-plugin-and-skills-zip).
    | **Способ авторизации** | **OAuth** |
    | **Авторизация OAuth-клиента** | **Без аутентификации** (no client secret) |
    | **Идентификатор клиента (Client ID)** | The Client ID you copied from Quotcat |
-   | **URL авторизации** | `https://mcp.quotcat.ru/authorize` |
-   | **URL получения токена** | `https://mcp.quotcat.ru/token` |
+   | **URL авторизации** | `https://staging.quotalogic.io/authorize` |
+   | **URL получения токена** | `https://staging.quotalogic.io/token` |
    | **Области доступа (Scopes)** | Leave blank |
 
 4. Check that the callback URL is `https://alice.yandex.ru/plugins/oauth/callback`, then click **Создать**.

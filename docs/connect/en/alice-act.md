@@ -55,7 +55,7 @@
 
 ### Add skills
 
-1. Download [the skills ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.89.zip).
+1. Download [the skills ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.92.zip).
 2. In Alice, open **Плагины → Навыки**, click **+**, and upload the ZIP as is. The list will show one Quotcat skill with all workflows.
 
 ## Alice AI for Business in Yandex 360
@@ -110,7 +110,7 @@ Each employee creates their own plugin and signs in to Quotcat with their own ac
 
 #### Add skills
 
-1. Download [the skills ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.89.zip).
+1. Download [the skills ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-skills-0.5.92.zip).
 2. In Alice, open **Плагины → Навыки**, click **+**, and upload the ZIP as is. The list will show one Quotcat skill with all workflows.
 
 ## Alice AI Pro for Business in Yandex Cloud
@@ -119,7 +119,7 @@ Sign in to Quotcat with access to a Quotcat workspace. The workspace owner or an
 
 ### Yandex Cloud admin
 
-1. Download the [ready-to-upload Yandex Cloud plugin ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-cloud-0.5.89.zip). It contains MCP and all Quotcat skills.
+1. Download the [ready-to-upload Yandex Cloud plugin ZIP](https://raw.githubusercontent.com/quotcatapp/plugins/refs/heads/main/yandex/quotcat-yandex-cloud-0.5.92.zip). It contains MCP and all Quotcat skills.
 2. With the `ai.workProfiles.admin` role, open [Management in Yandex Cloud](https://aistudio.yandex.ru/manage). In **Плагины организации → Добавить плагин**, enter **Quotcat**, select the ZIP, and click **Добавить**.
 3. In **Профили**, open the profile you want to use. Add the package under **Плагины → Плагины организации**, then save the profile.
 4. With the `admin` role, in **Рабочие места**, issue the employee a workplace with this profile or assign the profile to an existing workplace. The employee needs an **Алиса AI Про для бизнеса** subscription and a workplace to use the plugin. [Workplaces](https://aistudio.yandex.ru/ru/docs/ai-studio/manage/operations/manage-runtimes)

@@ -1,10 +1,6 @@
 # ChatGPT app
 
-[English](codex-desktop.md) · [Русский](../ru/codex-desktop.md)
-
-For the desktop ChatGPT app: the **Codex** and **ChatGPT** tabs. For a terminal: [Codex in a terminal](codex-terminal.md).
-
-The `quotcatapp/plugins` repository must be public.
+For the desktop ChatGPT app: the **Codex** and **ChatGPT** tabs.
 
 ## Install
 
@@ -15,7 +11,7 @@ The `quotcatapp/plugins` repository must be public.
 
 ## Sign in to Quotcat
 
-1. After **+** the Quotcat sign-in page opens. Sign in, check the workspace and confirm.
+1. After **+** the Quotcat sign-in page opens. Sign in, check the company and confirm.
 2. The app returns to the plugin list and shows "Quotcat plugin installed".
 3. Click **Try now** or open the **Codex** or **ChatGPT** tab and ask: "Show my catalogs". A list of your catalogs appears.
 
@@ -38,8 +34,8 @@ If a member sees the Quotcat skills but ChatGPT cannot read their catalogs, give
 ### For workspace members
 
 1. Switch to the organization workspace. In **Plugins**, open the workspace tab and install **Quotcat** if it is not already installed.
-2. Open **Quotcat MCP**, select **Connect**, and sign in with your Quotcat account. Review the Quotcat workspace and confirm access.
-3. Start a new chat, select **Quotcat MCP** using `@`, and ask “Show my catalogs”. The connection works when ChatGPT returns catalogs from your workspace.
+2. Open **Quotcat MCP**, select **Connect**, and sign in with your Quotcat account. Review the company in Quotcat and confirm access.
+3. Start a new chat, select **Quotcat MCP** using `@`, and ask “Show my catalogs”. The connection works when ChatGPT returns catalogs from your company.
 
 If the skills package is marked **Desktop only**, use that package in the desktop app. The separate **Quotcat MCP** connection can provide catalog access in the browser.
 

@@ -1,7 +1,5 @@
 # Connect Quotcat to Alice AI
 
-**English** · [Русский](../ru/alice-act.md)
-
 | Alice version | What you need | How to connect Quotcat |
 | --- | --- | --- |
 | [Personal Alice AI](#personal-alice-ai) | **Действуй!** with the **Алиса Плюс** add-on. | Create a personal MCP plugin and upload one ZIP with all the skills. |
@@ -15,8 +13,8 @@
 ### Connect the plugin
 
 1. Sign in to Quotcat.
-2. Open the workspace you want to connect the agent to.
-3. In the workspace settings, open **Агенты и доступ** (**Agents and access**) and turn on **Разрешить подключать агентов** (**Allow connecting agents**). You need workspace owner or admin permissions for this step.
+2. Open the company you want to connect the agent to.
+3. In the company settings, open **Агенты и доступ** (**Agents and access**) and turn on **Разрешить подключать агентов** (**Allow connecting agents**). You need company owner or admin permissions for this step.
 4. Open [Alice AI](https://alice.yandex.ru/) and switch to **Действуй!**. This mode requires the **Алиса Плюс** add-on.
 
    If you see **Получить ранний доступ**, click it and review the permissions Yandex requests for Mail, Disk and Calendar before confirming. [Yandex help](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
@@ -49,7 +47,7 @@
 
 10. If you are already signed in to Quotcat, the agent connection page opens right away. If you are signed out, you will see a sign-in or registration form. Sign in or create an account.
 
-    On the connection page, check the workspace named in the Alice AI access request. If this is the workspace you want to connect, click **Разрешить**.
+    On the connection page, check the company named in the Alice AI access request. If this is the company you want to connect, click **Разрешить**.
 
 11. In Alice, open **Плагины → Мои**. Under **Созданные мной**, check that **Quotcat** appears with a check mark on its icon. In Quotcat, check **Агенты и доступ → Мои подключения** (**My connections**) for **Алиса AI** (**Alice AI**).
 
@@ -72,8 +70,8 @@ Each employee creates their own plugin and signs in to Quotcat with their own ac
 #### Connect the plugin
 
 1. Sign in to Quotcat.
-2. Open the workspace you want to connect the agent to.
-3. In the workspace settings, open **Агенты и доступ** (**Agents and access**) and turn on **Разрешить подключать агентов** (**Allow connecting agents**). You need workspace owner or admin permissions for this step.
+2. Open the company you want to connect the agent to.
+3. In the company settings, open **Агенты и доступ** (**Agents and access**) and turn on **Разрешить подключать агентов** (**Allow connecting agents**). You need company owner or admin permissions for this step.
 4. Open [Alice AI](https://alice.yandex.ru/), select the organization space and switch to **Задачи**.
 5. Open **Плагины** in the sidebar and click **+** to the right of the search field.
 6. Fill in the basic fields.
@@ -104,7 +102,7 @@ Each employee creates their own plugin and signs in to Quotcat with their own ac
 
 10. If you are already signed in to Quotcat, the agent connection page opens right away. If you are signed out, you will see a sign-in or registration form. Sign in or create an account.
 
-    On the connection page, check the workspace named in the Alice AI access request. If this is the workspace you want to connect, click **Разрешить**.
+    On the connection page, check the company named in the Alice AI access request. If this is the company you want to connect, click **Разрешить**.
 
 11. In Alice, open **Плагины → Мои**. Under **Созданные мной**, check that **Quotcat** appears with a check mark on its icon. In Quotcat, check **Агенты и доступ → Мои подключения** (**My connections**) for **Алиса AI** (**Alice AI**).
 
@@ -115,7 +113,7 @@ Each employee creates their own plugin and signs in to Quotcat with their own ac
 
 ## Alice AI Pro for Business in Yandex Cloud
 
-Sign in to Quotcat with access to a Quotcat workspace. The workspace owner or an admin turns on **Разрешить подключать агентов** (**Allow connecting agents**) under **Агенты и доступ** (**Agents and access**).
+Sign in to Quotcat with access to the company you want to connect. The company owner or an admin turns on **Разрешить подключать агентов** (**Allow connecting agents**) under **Агенты и доступ** (**Agents and access**).
 
 ### Yandex Cloud admin
 
@@ -127,5 +125,5 @@ Sign in to Quotcat with access to a Quotcat workspace. The workspace owner or an
 ### Employee using a workplace
 
 1. Open [Alice AI Pro for Business](https://aistudio.yandex.ru/agents) with your organization account and select the workplace with the assigned profile.
-2. In the plugin catalog, open **Quotcat**. If Alice asks you to connect Quotcat, sign in with your Quotcat account, check the selected workspace, and approve access.
-3. Ask Alice to show the catalogs using **Quotcat** and check that the response lists catalogs from the selected workspace.
+2. In the plugin catalog, open **Quotcat**. If Alice asks you to connect Quotcat, sign in with your Quotcat account, check the selected company, and approve access.
+3. Ask Alice to show the catalogs using **Quotcat** and check that the response lists catalogs from the selected company.

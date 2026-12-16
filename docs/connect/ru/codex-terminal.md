@@ -1,10 +1,4 @@
-# Codex в терминале
-
-[English](../en/codex-terminal.md) · **Русский**
-
-Для `codex` в терминале. Для приложения ChatGPT: [Приложение ChatGPT](codex-desktop.md).
-
-Репозиторий `quotcatapp/plugins` должен быть публичным.
+# Codex CLI
 
 ## Установить
 
@@ -26,7 +20,7 @@ codex plugin add quotcat@quotcat-plugins
    codex mcp login quotcat
    ```
 
-2. Откроется браузер. Войдите в Quotcat, проверьте рабочее пространство и подтвердите.
+2. Откроется браузер. Войдите в Quotcat, проверьте Компанию и подтвердите.
 3. В терминале появится `Successfully logged in to MCP server 'quotcat'`.
 4. Проверьте вход: `codex mcp list`. У `quotcat` в колонке `Auth` стоит `OAuth`.
 5. Запустите `codex` и спросите: «Покажи мои каталоги». Появится список ваших каталогов.

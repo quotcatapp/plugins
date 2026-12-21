@@ -11,13 +11,13 @@ Skills that help the agent work with your Quotcat catalogs and commercial propos
 
 ## Before you install
 
-The plugin brings both the skills and the Quotcat connection (`.mcp.json`). After install, sign in once:
+In Codex and Claude, Quotcat **Plugin** includes the MCP connection. In ChatGPT chat, connect Quotcat **MCP** separately.
 
 - Claude app, **Code** tab: type only `/mcp`, then click **Connect** next to `quotcat`.
 - Claude Code in a terminal: run `/mcp`, choose `plugin:quotcat:quotcat`, then **Authenticate**.
-- Codex: `codex mcp login quotcat`.
+- [Codex desktop](docs/connect/en/codex-desktop.md) prompts you to sign in during installation. In the Codex CLI, run `codex mcp login quotcat`.
 - Claude chat and Cowork: open the plugin's **Connectors** tab and connect it. On Team and Enterprise an Owner adds the connector for the organization first.
-- ChatGPT web in a managed workspace: connect the separately provided **Quotcat MCP** app.
+- [ChatGPT chat](docs/connect/en/chatgpt-chat.md) requires both Quotcat **Plugin** and Quotcat **MCP**.
 
 If you already added the same server by hand, Claude Code keeps one copy, but Codex shows two. In Codex remove the manual one: `codex mcp remove <name>`, with its name from `codex mcp list` (not `quotcat`).
 
@@ -29,7 +29,7 @@ For personal Alice AI and Yandex 360, create a personal Quotcat MCP plugin and u
 
 [Download the Alice packages](yandex/README.md) · [English setup guide](docs/connect/en/alice-act.md) · [Инструкция на русском](docs/connect/ru/alice-act.md)
 
-## Install in Codex and ChatGPT desktop
+## Install in the Codex CLI
 
 ```bash
 codex plugin marketplace add quotcatapp/plugins
@@ -39,23 +39,21 @@ codex plugin list --marketplace quotcat-plugins
 
 Restart ChatGPT desktop or start a new Codex chat after installation.
 
-## Use in Codex and ChatGPT desktop Work
+## Use in Codex
 
 Type `$` and select a skill such as `$quotcat:catalog-import`. On this surface, `@` searches files and previous chats; it does not invoke a skill.
 
 For an import check, make the agent show the column mapping and wait for a separate yes. After the import, ask it to read the created product and compare the stored values with the file. A known backend import bug can store a fractional price one cent lower (`19.99` as `19.98`) while reporting success with no warnings. Use a whole-number test price when checking only the plugin, or verify every fractional price until the backend is fixed.
 
-## Install in ChatGPT web
+## Connect to ChatGPT
 
-The GitHub marketplace provides the skills package. Workspace members also need access to **Quotcat MCP** and must sign in with their own Quotcat account to read catalogs. See the [setup steps for admins and members](docs/connect/en/codex-desktop.md#set-up-quotcat-for-a-chatgpt-workspace).
+The GitHub marketplace provides the skills package. Workspace members also need access to **Quotcat MCP** and must sign in with their own Quotcat account to read catalogs. The [ChatGPT guide](docs/connect/en/chatgpt-chat.md) covers workspace members, individual setup and admins.
 
 Test with a whole-number price, require a separate yes after the column mapping, and read the created product back after import. The check is complete only when both the skill and Quotcat MCP tools are available. A loaded skill with missing tools proves only that the GitHub package was imported.
 
 If **Admin → Plugins** is unavailable, a workspace admin must perform the import. This GitHub marketplace is not a public-directory release and cannot currently be self-installed in an ordinary web account. A **Desktop only** plugin cannot run on the web.
 
 Workspace marketplaces sync daily. Admins can request an immediate update under **Admin → Plugins → Marketplaces → Sync now**; start a new chat afterward. Deleting the marketplace removes every plugin imported from it, but does not disconnect a separately installed MCP app.
-
-See OpenAI's [plugin guide](https://learn.chatgpt.com/docs/plugins) and [GitHub marketplace import guide](https://learn.chatgpt.com/docs/enterprise/plugin-management).
 
 ## Install in Claude Code
 

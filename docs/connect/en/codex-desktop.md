@@ -1,42 +1,49 @@
-# ChatGPT app
+# Connect to Codex in the ChatGPT app
 
-For the desktop ChatGPT app: the **Codex** and **ChatGPT** tabs.
+The Quotcat plugin adds skills and connects Codex to your company’s data.
 
-## Install
+## Personal setup
 
-1. In the side menu of the app, open **Plugins**.
-2. Click **Add**, then **Add marketplace**.
-3. In the **Source** field enter `quotcatapp/plugins`. Leave **Git ref** and **Sparse paths** empty. Click **Add marketplace**.
-4. On the **Personal** tab, in the **Quotcat Plugins** section, click **+** to the right of `quotcat`.
+### Install the Quotcat plugin
 
-## Sign in to Quotcat
+1. Open the ChatGPT desktop app.
+2. Select **Plugins** in the sidebar.
+3. Click **Add**, then **Add marketplace**.
+4. Enter `quotcatapp/plugins` in **Source**.
+5. Leave **Git ref** and **Sparse paths** empty.
+6. Click **Add marketplace**.
+7. On the **Personal** tab, find **Quotcat Plugins**.
+8. Click **+** next to `quotcat`.
+9. On the page that opens, sign in with your Quotcat account.
+10. Check the company name and confirm access.
+11. Wait for the “Quotcat plugin installed” message.
+12. Start a new conversation on the **Codex** tab and send “Show my catalogs”.
+13. Check that Codex lists your company’s catalogs.
 
-1. After **+** the Quotcat sign-in page opens. Sign in, check the company and confirm.
-2. The app returns to the plugin list and shows "Quotcat plugin installed".
-3. Click **Try now** or open the **Codex** or **ChatGPT** tab and ask: "Show my catalogs". A list of your catalogs appears.
-
-## Turn off and remove
-
-1. Open the Quotcat card in **Plugins** and click **Remove**.
-2. To remove the marketplace too: **Plugins**, the **Store** tab, remove `Quotcat Plugins`.
-
-## Set up Quotcat for a ChatGPT workspace
-
-If a member sees the Quotcat skills but ChatGPT cannot read their catalogs, give them access to the separate **Quotcat MCP** connection.
+## Workspace setup
 
 ### For workspace admins
 
-1. If the workspace does not have the plugin yet, open **Admin Console → Plugins → Add → Import marketplace**. Set **Source** to `https://github.com/quotcatapp/plugins`, leave **Path** empty, and set **Branch, tag, or commit** to `main`. Authorize GitHub access if prompted.
-2. In **Admin Console → Plugins**, open **Quotcat**. Choose **Available** to let members install it or **Installed** to install it automatically.
-3. If **Quotcat MCP** is missing, switch to the organization workspace in your browser and open **Plugins → + → Add custom MCP server**. Use `Quotcat MCP` as the name, `https://mcp.quotcat.ru` as the server URL, and **OAuth** for authentication. Select **Create as a plugin** and check that ChatGPT found the tools. If an existing connection uses a different server URL, update it or recreate the connection and sign in again.
-4. In **Admin Console → Plugins**, open **Quotcat MCP** and set its **Installation policy** for the same members. With **Enterprise/Edu**, you can grant access by role. With **Business**, the installation policy applies to the whole workspace.
+1. Open **Admin Console** and select your workspace.
+2. Open **Plugins → Add → Import marketplace**.
+3. Enter `https://github.com/quotcatapp/plugins` in **Source**.
+4. Leave **Path** empty.
+5. Enter `main` in **Branch, tag, or commit**.
+6. Authorize access to the GitHub repository and complete the import.
+7. In **Admin Console → Plugins**, open the **Quotcat** card.
+8. Under **Installation policy**, select **Available** so members can install the plugin from the workspace tab.
 
 ### For workspace members
 
-1. Switch to the organization workspace. In **Plugins**, open the workspace tab and install **Quotcat** if it is not already installed.
-2. Open **Quotcat MCP**, select **Connect**, and sign in with your Quotcat account. Review the company in Quotcat and confirm access.
-3. Start a new chat, select **Quotcat MCP** using `@`, and ask “Show my catalogs”. The connection works when ChatGPT returns catalogs from your company.
+#### Install the Quotcat plugin
 
-If the skills package is marked **Desktop only**, use that package in the desktop app. The separate **Quotcat MCP** connection can provide catalog access in the browser.
-
-[Import a marketplace](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) · [Connect MCP in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+1. Open the ChatGPT desktop app.
+2. Open the profile menu and select your organization’s workspace.
+3. Open **Plugins** in the sidebar.
+4. Select the tab with your organization’s name.
+5. Open the **Quotcat** card and click **Install**.
+6. On the page that opens, sign in with your Quotcat account.
+7. Check the company name and confirm access.
+8. Wait for the “Quotcat plugin installed” message.
+9. Start a new conversation on the **Codex** tab and send “Show my catalogs”.
+10. Check that Codex lists your company’s catalogs.
